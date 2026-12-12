@@ -1,4 +1,12 @@
-<<<<<<< HEAD
+# Final Project
+
+CSC272 Appointment Calendar Application
+
+This project allows users to:
+- Add appointments
+- Remove appointments
+- View appointments for a selected day
+
 ## Getting Started
 
 Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
